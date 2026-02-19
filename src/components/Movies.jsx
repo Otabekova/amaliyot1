@@ -1,4 +1,4 @@
-const Movie = ({ title, year, imageUrl }) => {
+const MovieCard = ({ title, year, imageUrl }) => {
 
     return (
         <>
@@ -11,4 +11,4 @@ const Movie = ({ title, year, imageUrl }) => {
     )
 }
 
-export default Movie
+export default MovieCard;

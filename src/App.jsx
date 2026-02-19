@@ -1,22 +1,25 @@
 import './App.css'
 import { Routes, Route } from "react-router"
 import Home from './components/Home'
-import Movie from './components/movie'
+import Movie from "./Movie";
+import Layout from './layouts/Layout';
 
 
 
 
 
 
-const App = () => {
+function App() {
   return (
     <>
       <Routes>
-        <Route path='/' element={ <Home /> } ></Route>
-        <Route path='/movies' element={ <h1>Movies</h1> } ></Route>
+        <Route path="/" element={<Layout />}>
+          <Route index element={<Home />}></Route>
+          <Route path="/Movies" element={<Movie />}></Route>
+        </Route>
       </Routes>
     </>
-  )
+  );
 }
 
 export default App
