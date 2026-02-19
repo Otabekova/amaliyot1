@@ -2,6 +2,12 @@ import './App.css'
 import { Routes, Route } from "react-router"
 import Home from './components/Home'
 
+
+
+
+
+
+
 const App = () => {
   return (
     <>
